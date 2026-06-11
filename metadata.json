@@ -1,0 +1,6 @@
+{
+  "name": "CampusMart X",
+  "description": "Enterprise-grade smart student marketplace ecosystem featuring textbook trade-ins, laptop deals, stationery subcategories, Side-by-Side item comparison, real-time Swiggy alerts, and Gemini-powered smart AI chats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
